@@ -40,3 +40,7 @@ mvn exec:java
 ## Student Management
 
 The system supports updating student information, including personal details, faculty, department, and student status.
+
+Student records can be assigned an ACTIVE, SUSPENDED, or GRADUATED status.
+
+Student records can be reviewed and updated by authorized university staff.
