@@ -36,3 +36,7 @@ mvn exec:java
 - Polymorphic GPA calculation
 - `List`, `Set`, and `Map` collection examples
 - DAO classes and PreparedStatements
+
+## Student Management
+
+The system supports updating student information, including personal details, faculty, department, and student status.
